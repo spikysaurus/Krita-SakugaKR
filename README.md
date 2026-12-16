@@ -1,6 +1,6 @@
-# KRITA-SakugaKR
+# Krita-SakugaKR
 
-A Krita docker plugin for 2D Animation, with features : <br>
+A Krita plugin for 2D Animation, with features : <br>
 <ul>
   <li>Camera Frame Stamp</li>
   <li>Auto Create Animation Layers and Import Animation Keyframes</li>
